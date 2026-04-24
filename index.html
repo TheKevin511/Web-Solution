@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.bunny.net/css?family=alex-brush:400" rel="stylesheet" />
+    <script src="https://kit.fontawesome.com/4146d8b2dd.js" crossorigin="anonymous"></script>
+    <title>Web Solution</title>
+</head>
+<body>
+    
+    <!-- l'en-tête et la section hero -->
+    <div class="header-and-hero">
+        <div class="header">
+            <header>
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="Images/Logo.png" alt="Logo Web solution" height="160">
+                    </a>
+                </div>
+                <div class="menu">
+                    <nav>
+                        <ul>
+                            <li>
+                                <a href="index.html">Accueil</a>
+                            </li>
+                            <li>
+                                <a href="#services">Services</a>
+                            </li>
+                            <li>
+                                <a href="#about">A propos</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Le bouton contact -->
+                <div class="btn-contact">
+                    <a href="#contact" class="link-contact">Contact</a>
+                </div>
+            </header>
+        </div>
+
+        <div class="hero">
+            <div class="hero-text">
+                <label>Bienvenue</label>
+                <h1>Solution Web sur mesure pour votre entreprise </h1>
+                <p>Nous concevons des sites modernes, rapides et adaptés à tous les écrans pour booster votre présence en ligne.</p>
+                <a href="#">En savoir plus</a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- MAIN -->
+    <main>
+    
+        <!-- SECTION SERVICE -->
+        <section class="section-services" id="services">
+            <div class="title">
+                <h2>NOS SERVICES</h2>
+                <p>Ce que nous proposons à nos clients</p>
+            </div>
+            
+
+            <!-- L'ensemble des services -->
+            <div class="services">
+                <div class="card-service one">
+                    <i class="fa-solid fa-display" style="color: #26008F;"></i>
+                    <h3>Création de site web</h3>
+                    <p>Design moderne et responsive, adapté à tous les supports mobiles et desktop.</p>
+                </div>
+                <div class="card-service two">
+                    <i class="fa-regular fa-clock" style="color: rgb(99, 230, 190);"></i>
+                    <h3>Maintenance & support</h3>
+                    <p>Suivi et mise à jour de votre site pour garantir sa performance dans le temps.</p>
+                </div>
+                <div class="card-service three">
+                    <i class="fa-solid fa-bolt" style="color: rgb(255, 212, 59);"></i>
+                    <h3>Optimisation SEO</h3>
+                    <p>Améliorez votre visibilité sur les moteurs de recherche et attirez plus de clients.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <hr style="width: 50%; margin-left: 23%; margin-bottom: 5%; border: 0.7px solid #26008F;">
+
+        <!-- SECTION ABOUT -->
+        <section class="section-about" id="about">
+
+            <!-- Une description de l'entreprise -->
+            <div class="describe">
+                <h2 class="sous-titre">Qui sommes nous ?</h2>
+                <p>Fondée en 2018, Web Solution est une agence web passionnée par la création de solutions digitales de qualité. Notre équipe accompagne les PME et startups dans leur transformation numérique avec sérieux et créativité.</p>
+            </div>
+
+            <!-- Les differents chiffres -->
+            <div class="chiffres">
+                <div class="card-chiffres">
+                    <h2>120+</h2>
+                    <p>Projets livrés</p>
+                </div>
+                <div class="card-chiffres">
+                    <h2>98%</h2>
+                    <p>Clients satisfaits</p>
+                </div>
+                <div class="card-chiffres">
+                    <h2>6 ans </h2>
+                    <p>D'expérience</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Un trait horizontale -->
+        <hr style="width: 50%; margin-left: 23%; margin-bottom: 5%; border: 0.7px solid #26008F;">
+
+
+        <section class="section-contact" id="contact">
+            <div class="contact">
+                <h2>Contactez-nous</h2>
+                <p>Une question, un projet ? Remplissez le formulaire ou contactez-nous directement via les informations ci-contre.</p>
+                <p><span class="point">. &nbsp;</span>contact@websolution.com</p>
+                <p><span class="point">. &nbsp;</span>+2252700426754</p>
+                <p><span class="point">. &nbsp;</span>Abidjan, Côte d'Ivoire</p>
+            </div>
+            <div class="formulaire">
+                <form id="formulaire">
+                    <div class="div-form">
+                        <label for="name">Nom complet</label>
+                        <br>
+                        <input type="text" id="name" name="name_client" placeholder="Votre nom" required>
+                    </div>
+
+                    <div class="div-form">
+                        <label for="mail">Adresse mail</label>
+                        <br>
+                        <input type="email" name="email_client" id="mail" placeholder="Votre@email.com" required> 
+                    </div>
+
+                    <div class="div-form">
+                        <label for="message">Message</label>
+                        <br>
+                        <textarea name="message_client" id="message" rows="10" style="width: 100%; resize: none;" required placeholder="Votre message"></textarea>
+                    </div>
+
+                    <div class="div-form">
+                        <button class="btn-form" type="submit">Envoyer</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+     </main>
+
+     <!-- FOOTER -->
+      <footer>
+        <div class="logo">
+            <a href="index.html">
+                <img src="Images/Logo.png" alt="Logo Web solution" height="100">
+            </a>
+        </div>
+        <div class="privacy">
+            <p>© 2026 Web Solution — Tous droits réservés</p>
+        </div>
+      </footer>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

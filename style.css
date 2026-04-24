@@ -1,0 +1,306 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+/* Les variables de couleurs utilisée plus tard */
+:root{
+    --principal : #26008F;
+    --font : 'Roboto', sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* Le corps de toute la page */
+body{
+    background-color:white;
+    font-family: var(--font);
+    font-size: 17px;
+    animation: body 0.7s ease-in-out;
+}
+@keyframes body{
+    from{
+        opacity: 0;
+    }
+}
+
+/* En-tête et section hero */
+.header-and-hero{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    color: white;
+    background: linear-gradient(to right , rgba(0,0,0,0.3)) , url(Images/Arriere\ plan\ section\ hero.jpg);
+    background-repeat: none;
+    background-size: cover;
+    background-position:center;
+    background-attachment: fixed;
+    height:100vh;
+
+    margin-bottom: 5%;
+
+}
+
+/* L'En-tête */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+}
+
+
+/* Le menu de navigation */
+.menu nav ul li{
+    display: inline;
+    margin-right: 50px;
+}
+
+.menu nav ul li a , .link-contact{
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.menu nav ul li a:hover{
+    color: var(--principal);
+}
+
+/* Le bouton contact */
+header .btn-contact .link-contact {
+    background-color: var(--principal);
+    border-radius: 10px;
+    padding: 10px 30px;
+    transition: 0.4s;
+    font-weight: 600;
+}
+
+header .btn-contact .link-contact:hover , .hero-text a:hover {
+    background-color:aliceblue;
+    color: var(--principal);
+}
+
+
+/* Le texte de la section hero */
+.hero{
+    display: flex;
+    justify-content: center;
+    padding:  0 5%;
+}
+
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    width: 50%;
+    padding: 40px;
+    animation: hero-text 2s;
+}
+
+@keyframes hero-text{
+    from{
+        transform: translateY(30%);
+    }
+}
+
+.hero-text label{
+    font-family: 'Alex Brush', handwriting;
+    font-size: 40px;
+    line-height: 1px;
+}
+
+.hero-text a{
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 10px 30px;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+
+/* SECTION SERVICES */
+.section-services{
+    margin-bottom: 10%;
+}
+
+.section-services .title{
+    margin-left: 5%;
+}
+
+.section-services h2{
+    color: var(--principal);
+}
+
+.section-services p{
+    color: rgb(61, 61, 61);
+}
+.section-services .services{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 5% ;
+}
+
+.services .card-service{
+    text-align: center;
+    width: 25%;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.card-service i{
+    margin-bottom: 25px;
+}
+
+.card-service h3{
+    margin-bottom: 25px;
+}
+
+
+.one{
+    border: 1px solid #26008F;
+    background-color: rgba(38, 0, 143, 0.31);
+}
+
+.two{
+    border: 1px solid rgb(99, 230, 190);
+    background-color: rgba(99, 230, 191, 0.31);
+}
+
+.three{
+    border: 1px solid rgb(255, 212, 59);
+    background-color: rgb(255, 212, 59, 0.31);
+}
+
+
+
+/* SECTION ABOUT */
+.section-about{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5%;
+    align-items: center;
+    margin-bottom: 10%;
+}
+
+.section-about .sous-titre{
+    color: var(--principal);
+    margin-bottom: 25px;
+}
+
+.section-about p {
+    color: rgb(61, 61, 61);
+    line-height: 35px
+}
+
+.section-about .describe{
+    width: 30%;
+}
+
+.chiffres{
+    display: flex;
+    gap: 50px;
+}
+
+.chiffres h2{
+    color: var(--principal);
+}
+
+
+/* SECTION CONTACT */
+.section-contact{
+    display: flex;
+    gap: 20%;
+    padding: 0 5% ;
+
+}
+
+.section-contact .contact{
+    width: 50%;
+}
+
+.contact h2{
+    color: var(--principal);
+    margin-bottom: 30px;
+}
+
+.contact p{
+    line-height: 30px;
+}
+
+.contact p .point{
+    color: var(--principal);
+    font-size: 50px;
+}
+
+/* Formulaire */
+.formulaire{
+    width: 300px;
+}
+.formulaire .div-form{
+    margin-bottom: 25px;
+    width: 100%
+}
+
+.div-form label{
+    color: var(--principal);
+    font-size: 14px;
+}
+
+.div-form input{
+    width: 100%;
+    height: 40px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--principal);
+    transition: 0.2s;
+}
+
+.div-form textarea{
+    border-radius: 10px;
+    border: 1px solid var(--principal);
+    padding: 10px;
+    transition: 0.2s;
+}
+
+.div-form input:focus , textarea:focus{
+    outline: 2px solid #26008f7e
+}
+
+.div-form input::placeholder{
+    color: #26008f75
+}
+
+textarea::placeholder{
+    color: #26008f75
+}
+
+/* BOUTON DU FORMULAIRE */
+.btn-form{
+    background-color: var(--principal);
+    border: none;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 10px;
+    width: 100%;
+    cursor: pointer;
+}
+
+
+/* FOOTER */
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    background: linear-gradient(to right, #430fd4 , var(--principal)) ;
+}
+
+footer p{
+    color: white;
+}
